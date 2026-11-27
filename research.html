@@ -90,6 +90,7 @@ h1.page .dot{color:var(--gold)}
 .plates.pair{margin-bottom:40px}
 .plates.pair .plate img{aspect-ratio:16/10;object-fit:cover;object-position:center}
 .plates.pair .plate img.top{object-position:top}
+.plates.pair .plate img.fit{object-fit:contain}
 .plate{margin:0}
 .plate img{width:100%;height:auto;display:block;box-sizing:border-box;padding:4px;background:var(--paper-2);border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);outline:1px solid color-mix(in srgb,var(--ink) 8%,transparent);outline-offset:-5px}
 .plate figcaption{margin-top:9px;font-size:13.5px;line-height:1.5;color:var(--muted);max-width:52ch}
@@ -261,7 +262,7 @@ img{-webkit-user-drag:none;user-drag:none;-webkit-user-select:none;user-select:n
         <figcaption><span class="pn"></span>The Veeco MultiMode inside its acoustic enclosure, with the head shown up close in the inset. A laser bounces off the back of the cantilever onto a photodetector, which is how the tip's motion is tracked.</figcaption>
       </figure>
       <figure class="plate" data-path="images/research/afm-film.jpg">
-        <img src="images/research/afm-film.jpg" alt="NanoScope height scan of an ALD aluminum oxide film on silicon, showing a mostly flat surface with a few raised spots and triangular pits">
+        <img class="fit" src="images/research/afm-film.jpg?v=2" alt="NanoScope height scan of an ALD aluminum oxide film on silicon, showing a mostly flat surface with a few raised spots and triangular pits">
         <figcaption><span class="pn"></span>An AFM height scan of one of my Al₂O₃ films on n-Si(111), 18 µm across. The bright spots are raised features and the dark triangles are pits. A flatter, more even film is what I'm working toward.</figcaption>
       </figure>
     </div>
